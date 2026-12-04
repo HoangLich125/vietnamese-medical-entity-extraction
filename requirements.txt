@@ -1,0 +1,8 @@
+# Mirrors the original Colab installation, not a verified environment lock.
+# PyTorch and google.colab are provided by the Colab runtime.
+transformers
+accelerate
+bitsandbytes
+json-repair
+pydantic
+outlines
